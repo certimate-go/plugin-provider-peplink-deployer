@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "peplink",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "certificateType",
+        "valueType": "select",
+        "labelKey": "plugin.peplink.deploy.certificateType",
+        "required": true,
+        "default": "webadmin",
+        "options": [
+          {
+            "value": "webadmin",
+            "labelKey": "plugin.peplink.deploy.certificateType.webadmin"
+          },
+          {
+            "value": "chub",
+            "labelKey": "plugin.peplink.deploy.certificateType.chub"
+          },
+          {
+            "value": "openvpn",
+            "labelKey": "plugin.peplink.deploy.certificateType.openvpn"
+          },
+          {
+            "value": "portal",
+            "labelKey": "plugin.peplink.deploy.certificateType.portal"
+          },
+          {
+            "value": "webproxy",
+            "labelKey": "plugin.peplink.deploy.certificateType.webproxy"
+          },
+          {
+            "value": "wwan_ca",
+            "labelKey": "plugin.peplink.deploy.certificateType.wwan_ca"
+          },
+          {
+            "value": "wwan_client",
+            "labelKey": "plugin.peplink.deploy.certificateType.wwan_client"
+          }
+        ]
+      }
+    ]
+  }
+}

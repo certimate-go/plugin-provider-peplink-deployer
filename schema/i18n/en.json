@@ -1,0 +1,16 @@
+{
+  "plugin.peplink.displayName": "Peplink",
+  "plugin.peplink.description": "Replace a certificate in a Peplink router certificate slot.",
+  "plugin.peplink.access.serverUrl": "Server URL",
+  "plugin.peplink.access.username": "Username",
+  "plugin.peplink.access.password": "Password",
+  "plugin.peplink.access.allowInsecureConnections": "Skip TLS verification",
+  "plugin.peplink.deploy.certificateType": "Certificate type",
+  "plugin.peplink.deploy.certificateType.webadmin": "Web Admin SSL",
+  "plugin.peplink.deploy.certificateType.chub": "ContentHub",
+  "plugin.peplink.deploy.certificateType.openvpn": "OpenVPN CA",
+  "plugin.peplink.deploy.certificateType.portal": "Captive Portal SSL",
+  "plugin.peplink.deploy.certificateType.webproxy": "Proxy Root CA",
+  "plugin.peplink.deploy.certificateType.wwan_ca": "Wi-Fi WAN CA",
+  "plugin.peplink.deploy.certificateType.wwan_client": "Wi-Fi WAN Client"
+}

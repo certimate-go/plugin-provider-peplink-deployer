@@ -1,0 +1,16 @@
+{
+  "provider_type": "peplink",
+  "access_provider_type": "peplink",
+  "binary": "peplink.exe",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.peplink.displayName",
+  "description": "Replace a certificate in a Peplink router certificate slot.",
+  "icon": "peplink.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,16 @@
+{
+  "plugin.peplink.displayName": "Peplink",
+  "plugin.peplink.description": "替换 Peplink 路由器指定用途的证书。",
+  "plugin.peplink.access.serverUrl": "服务地址",
+  "plugin.peplink.access.username": "用户名",
+  "plugin.peplink.access.password": "密码",
+  "plugin.peplink.access.allowInsecureConnections": "跳过 TLS 证书校验",
+  "plugin.peplink.deploy.certificateType": "证书类型",
+  "plugin.peplink.deploy.certificateType.webadmin": "管理界面 SSL",
+  "plugin.peplink.deploy.certificateType.chub": "ContentHub",
+  "plugin.peplink.deploy.certificateType.openvpn": "OpenVPN CA",
+  "plugin.peplink.deploy.certificateType.portal": "认证门户 SSL",
+  "plugin.peplink.deploy.certificateType.webproxy": "代理根 CA",
+  "plugin.peplink.deploy.certificateType.wwan_ca": "Wi-Fi WAN CA",
+  "plugin.peplink.deploy.certificateType.wwan_client": "Wi-Fi WAN 客户端"
+}
